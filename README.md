@@ -1,89 +1,154 @@
-### Hi! 👋 I'm [Injamamul Haque][website]
-Innovative frontend focused full stack developer with over 4.5 years of experience building and maintaining responsive web and mobile apps. Proficient in HTML, CSS, JavaScript, Typescript, Sass, Rest API, React, React Native, Bootstrap, JQuery, Tailwind, Next js, express js, mongodb and Laravel; plus modern libraries and frameworks. Passionate about usability and possess working knowledge of Adobe Photoshop, Adobe XD and Figma.
+<div align="center">
+  <a href="https://injam.netlify.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+      <img alt="Injamamul Haque — Senior Next.js, Full-Stack & AI Engineer" src="./assets/banner-dark.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Scalable+SaaS%2C+Enterprise+ERP+%26+FinTech+Apps;Interactive+3D+%26+Motion+Web+Experiences+(GSAP+%C2%B7+Three.js+%C2%B7+Lenis);Shipping+Production+AI+Workflows+(LLM+APIs+%C2%B7+RAG+%C2%B7+MCP);Open+to+Remote+Senior+Roles+%26+Global+Agency+Retainers" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1100&color=0284C7&center=true&vCenter=true&width=720&lines=Building+Scalable+SaaS%2C+Enterprise+ERP+%26+FinTech+Apps;Interactive+3D+%26+Motion+Web+Experiences+(GSAP+%C2%B7+Three.js+%C2%B7+Lenis);Shipping+Production+AI+Workflows+(LLM+APIs+%C2%B7+RAG+%C2%B7+MCP);Open+to+Remote+Senior+Roles+%26+Global+Agency+Retainers" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Scalable+SaaS%2C+Enterprise+ERP+%26+FinTech+Apps;Interactive+3D+%26+Motion+Web+Experiences+(GSAP+%C2%B7+Three.js+%C2%B7+Lenis);Shipping+Production+AI+Workflows+(LLM+APIs+%C2%B7+RAG+%C2%B7+MCP);Open+to+Remote+Senior+Roles+%26+Global+Agency+Retainers" alt="Animated role headline" />
+  </picture>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=meinjam&label=Profile%20views&color=0e75b6&style=flat" alt="meinjam" />
+<p align="center">
+  <a href="https://injam.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-injam.netlify.app-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/meinjam"><img src="https://img.shields.io/badge/LinkedIn-meinjam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:injam.cse@gmail.com"><img src="https://img.shields.io/badge/Email-injam.cse%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/meinjam"><img src="https://img.shields.io/badge/LeetCode-meinjam-1E293B?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+  <a href="https://cssbattle.dev/player/meinjam"><img src="https://img.shields.io/badge/CSSBattle-meinjam-1E293B?style=for-the-badge&logo=css3&logoColor=38BDF8" alt="CSSBattle" /></a>
+</p>
 
-## I'm a Full Stack Developer!!
-- 📫 A tech lover and enthusiast who loves to explore new technologies.
-- 🔭 I’m currently working on react, node, express and mongodb.
-- 🌱 I’m currently learning jest, prisma and redux.
-- 👯 I’m looking to collaborate on node js.
-- 🥅 2023 Goals: Want to be an expert engineer.
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+## About Me
+
+I'm a **Senior Software Engineer (Full-Stack & AI)** from Dhaka, Bangladesh with **6+ years of production experience** designing, building, and scaling web applications across **Enterprise ERP, FinTech, OTT Streaming, Healthcare, and interactive 3D brand websites**.
+
+- **End-to-End Full-Stack Delivery:** Architecting multi-tenant SaaS & ERP systems with **React, Next.js (App Router, Server Actions), TypeScript, Node.js (Express.js), Laravel, MySQL, and MongoDB**.
+- **Design Systems & Speed:** Built **30+ reusable UI components** (`Tailwind CSS`, `shadcn/ui`) and improved initial load speed & **Core Web Vitals by ~35%** via SSR, route-level code splitting, caching, and virtualized tables.
+- **Interactive 3D & Motion Craft:** Building fluid scroll-scrubbed 3D showcases and kinetic web experiences with **React Three Fiber, Three.js, GSAP ScrollTrigger, Motion, and Lenis**—with `prefers-reduced-motion` accessibility built in.
+- **AI-Integrated Engineering:** Shipping production **LLM APIs (OpenAI, Claude, Gemini), RAG pipelines, MCP workflows**, and strict schema validation with **Zod + React Hook Form**.
+- **Availability:** Open immediately for **Remote Senior Frontend / Full-Stack / AI Engineer roles** and **international digital agency/startup retainers** (AU, UK, EU, US, UAE).
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+## Selected Production & Client Work
+
+| Project | Domain & Impact | Core Stack | Status |
+| :--- | :--- | :--- | :---: |
+| **Oxford Forex** | Australian FinTech currency exchange platform with real-time conversion calculators, live exchange rates & customer booking flows | `React` `TypeScript` `Tailwind CSS` `REST APIs` | [![Live](https://img.shields.io/badge/Live-Site-10B981?style=flat-square&logo=googlechrome&logoColor=white)](https://oxfordforex.com.au/) |
+| **Choto** | High-speed URL shortener & link analytics SaaS supporting custom aliases, QR code generation & real-time click tracking | `React` `TypeScript` `Node.js` `Tailwind CSS` | [![Live](https://img.shields.io/badge/Live-Site-10B981?style=flat-square&logo=googlechrome&logoColor=white)](https://choto.co/) |
+| **AB Global Enterprise ERP** | Multi-tenant ERP modules, granular RBAC, reusable data-grid/form systems (`Zod + RHF`) & AI-assisted `LLM/RAG` querying | `Next.js` `TypeScript` `Node.js` `Laravel` `LLM/RAG` | ![Enterprise](https://img.shields.io/badge/Enterprise-Private-334155?style=flat-square) |
+| **ATEC Global — eCook Panel** | Multi-role administrative operations dashboard consuming backend microservices APIs for IoT device telemetry & customer ops | `React` `Next.js` `TypeScript` `Redux Toolkit` | ![Enterprise](https://img.shields.io/badge/Enterprise-Private-334155?style=flat-square) |
+| **ABN OTT Streaming** | Multi-language OTT video streaming web platform with adaptive playback, content discovery carousels & responsive cross-device UI | `Next.js` `TypeScript` `Tailwind CSS` `i18n` | ![Enterprise](https://img.shields.io/badge/Client-Platform-334155?style=flat-square) |
+
+> Interactive 3D showcases & open-source builds — including **[NiTRO 3D](https://nitro-project-fawn.vercel.app/)**, **[3D Product Hero](https://3d-product-hero-nextjs.vercel.app/)**, and **[isra-media-player](https://github.com/meinjam/isra-media-player)** — are highlighted in the **Pinned Repositories** below.
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+## Tech Stack
+
+<table>
+  <tr>
+    <td width="190"><b>Frontend &amp; Motion</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,sass&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,sass&theme=light" />
+        <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,sass&theme=dark" height="36" alt="Frontend icons" />
+      </picture>
+      <br />
+      <img src="https://img.shields.io/badge/shadcn%2Fui-0F172A?style=flat-square" alt="shadcn/ui" />
+      <img src="https://img.shields.io/badge/GSAP-0F172A?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP" />
+      <img src="https://img.shields.io/badge/Motion-0F172A?style=flat-square" alt="Motion" />
+      <img src="https://img.shields.io/badge/Lenis-0F172A?style=flat-square" alt="Lenis" />
+      <img src="https://img.shields.io/badge/React_Native-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>State, Backend &amp; DB</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redux,nodejs,express,laravel,php,django,mysql,mongodb,firebase&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=redux,nodejs,express,laravel,php,django,mysql,mongodb,firebase&theme=light" />
+        <img src="https://skillicons.dev/icons?i=redux,nodejs,express,laravel,php,django,mysql,mongodb,firebase&theme=dark" height="36" alt="Backend and database icons" />
+      </picture>
+      <br />
+      <img src="https://img.shields.io/badge/TanStack_Query-0F172A?style=flat-square&logo=reactquery&logoColor=FF4154" alt="TanStack Query" />
+      <img src="https://img.shields.io/badge/Zustand-0F172A?style=flat-square" alt="Zustand" />
+      <img src="https://img.shields.io/badge/Zod-0F172A?style=flat-square&logo=zod&logoColor=3E67B1" alt="Zod" />
+      <img src="https://img.shields.io/badge/React_Hook_Form-0F172A?style=flat-square&logo=reacthookform&logoColor=EC5990" alt="React Hook Form" />
+      <img src="https://img.shields.io/badge/REST_%26_RBAC-0F172A?style=flat-square" alt="REST and RBAC" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI, Testing &amp; DevOps</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,jest,git,github,linux,vercel,sentry,figma&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,jest,git,github,linux,vercel,sentry,figma&theme=light" />
+        <img src="https://skillicons.dev/icons?i=docker,jest,git,github,linux,vercel,sentry,figma&theme=dark" height="36" alt="Testing and DevOps icons" />
+      </picture>
+      <br />
+      <img src="https://img.shields.io/badge/LLM_APIs-0F172A?style=flat-square&logo=openai&logoColor=38BDF8" alt="LLM APIs" />
+      <img src="https://img.shields.io/badge/RAG_Pipelines-0F172A?style=flat-square" alt="RAG" />
+      <img src="https://img.shields.io/badge/MCP-0F172A?style=flat-square" alt="MCP" />
+      <img src="https://img.shields.io/badge/Playwright-0F172A?style=flat-square" alt="Playwright" />
+      <img src="https://img.shields.io/badge/React_Testing_Library-0F172A?style=flat-square&logo=testinglibrary&logoColor=E33332" alt="RTL" />
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+## Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meinjam/meinjam/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/meinjam/meinjam/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/meinjam/meinjam/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
 
 <br />
 
-### Dev and Social Links:
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=meinjam&hide_border=false&border_radius=12&background=0D1117&border=1E293B&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=meinjam&hide_border=false&border_radius=12&background=FFFFFF&border=CBD5E1&stroke=E2E8F0&ring=0284C7&fire=0284C7&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0284C7&sideLabels=334155&dates=64748B" />
+    <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=meinjam&hide_border=false&border_radius=12&background=0D1117&border=1E293B&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Contribution Streak" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=meinjam&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=meinjam&theme=default" />
+    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=meinjam&theme=github_dark" alt="GitHub Profile Summary" />
+  </picture>
+</p>
 
-[<img align="left" alt="injam.netlify.app" height="27px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/social%20icons/planet-earth.png" />][website]
-[<img align="left" alt="injam | LeetCode" height="27px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/social%20icons/leetcode.svg" />][leetcode]
-[<img align="left" alt="injam | Css Battle" height="27px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/social%20icons/css-battle-logo-square.png" />][cssbattle]
-[<img align="left" alt="injam | LinkedIn" height="27px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/social%20icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="injam | whats app" height="27px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/social%20icons/whatsapp.svg" />][whatsapp]
-[<img align="left" alt="injam | Facebook" height="27px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/social%20icons/facebook.svg" />][facebook]
-[<img align="left" alt="injam | Instagram" height="27px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/social%20icons/instagram.svg" />][instagram]
-[<img align="left" alt="injam | Twitter" height="27px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/social%20icons/twitter.svg" />][twitter]
-<br />
-<br />
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
 
-### Languages and Tools:
-<img align="left" alt="HTML5" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/html.svg" />
-<img align="left" alt="CSS3" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/css.svg" />
-<img align="left" alt="BOOTSATRAP" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/bootstrap.svg" />
-<img align="left" alt="TAILWIND" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/tailwind.svg" />
-<img align="left" alt="Sass" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/sass-wordmark.svg" />
-<img align="left" alt="JavaScript" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/js.svg" />
-<img align="left" alt="Typescript" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/typescript.png" />
-<img align="left" alt="react" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/reactjs.svg" />
-<img align="left" alt="vue" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/vuejs.svg" />
-<img align="left" alt="node" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/nodejs.svg" />
-<img align="left" alt="express" height="25px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/express/express.png" />
-<img align="left" alt="laravel" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/laravel.svg" />
-<img align="left" alt="mongodb" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/mongodb.svg" />
-<img align="left" alt="MySQL" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/mysql.svg" />
-<img align="left" alt="Git" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/git.svg" />
-<img align="left" alt="Visual Studio Code" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/7f7d35422aeafe16e60bac363bdd6b8a620bef79/programming%20icons/vscode-original.svg" />
-<img align="left" alt="Jest" height="25px" src="https://raw.githubusercontent.com/meinjam/programming-icons/main/programming%20icons/jest.svg" />
-<img align="left" alt="Linux" height="25px" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" />
+<p align="center">
+  <b>Building something ambitious?</b> Let's connect — <a href="mailto:injam.cse@gmail.com">injam.cse@gmail.com</a> · <a href="https://linkedin.com/in/meinjam">LinkedIn</a> · <a href="https://injam.netlify.app/">Portfolio</a>
+</p>
 
-<br />
-<br />
-
-
-
-<br />
-
-<div align="">&nbsp;<img align="" src="https://github-readme-stats.vercel.app/api?username=meinjam&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" alt="Injamamul Haque" /></div>
-
-<br />
-
-<div align="">&nbsp;<img align="" src="https://github-readme-streak-stats.herokuapp.com/?user=meinjam&theme=tokyonight&hide_border=true" alt="Injamamul Haque" /></div>
-
-<br/>
-
-<div align="">&nbsp;<img align="" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meinjam&theme=tokyonight&show_icons=true&hide_border=true&layout=compact" alt="Injamamul Haque" /></div>
-
-
-<!--
-**meinjam/meinjam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-[website]: https://injam.netlify.app
-[facebook]: https://facebook.com/meinjam
-[linkedin]: https://linkedin.com/in/meinjam
-[instagram]: https://instagram.com/meinjam
-[twitter]: https://twitter.com/meinjam
-[whatsapp]: https://wa.me/8801685970744
-[leetcode]: https://leetcode.com/meinjam
-[cssbattle]: https://cssbattle.dev/player/meinjam
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=meinjam&label=PROFILE+VIEWS&color=0284c7&style=flat-square" alt="Profile views" />
+</p>

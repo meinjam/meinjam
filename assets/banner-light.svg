@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Injamamul Haque — Senior Next.js, Full-Stack &amp; AI Engineer</title>
+  <desc id="desc">Animated light-mode hero banner showcasing 6+ years of production full-stack, Next.js, TypeScript, GSAP/3D, and AI engineering experience.</desc>
+
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="55%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#E0F2FE" />
+    </linearGradient>
+
+    <linearGradient id="nameGradLight" x1="56" y1="95" x2="540" y2="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="70%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+
+    <linearGradient id="accentLineLight" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0" />
+      <stop offset="30%" stop-color="#0284C7" stop-opacity="0.85" />
+      <stop offset="70%" stop-color="#4F46E5" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="waveGradLight" x1="650" y1="40" x2="1180" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#4F46E5" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.06" />
+    </linearGradient>
+
+    <radialGradient id="orbCyanLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbIndigoLight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="dotGridLight" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748B" opacity="0.18" />
+    </pattern>
+
+    <clipPath id="frameClipLight">
+      <rect x="1" y="1" width="1198" height="318" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-18px, 14px); }
+    }
+    @keyframes floatAlt {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(16px, -12px); }
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(0.8); opacity: 0.85; }
+      70% { transform: scale(2.3); opacity: 0; }
+      100% { transform: scale(2.3); opacity: 0; }
+    }
+    @keyframes beamSlide {
+      0% { transform: translateX(-420px); opacity: 0; }
+      20% { opacity: 1; }
+      80% { opacity: 1; }
+      100% { transform: translateX(1240px); opacity: 0; }
+    }
+    @keyframes dashFlow {
+      0% { stroke-dashoffset: 320; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes cardFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes barGlow {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .orb-1 { animation: floatSlow 12s ease-in-out infinite; }
+    .orb-2 { animation: floatAlt 15s ease-in-out infinite; }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRing 2.2s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+    }
+    .top-beam { animation: beamSlide 6.5s ease-in-out infinite; }
+    .wave-flow {
+      stroke-dasharray: 12 8;
+      animation: dashFlow 14s linear infinite;
+    }
+    .metrics-card { animation: cardFloat 7s ease-in-out infinite; }
+    .glow-bar { animation: barGlow 3.2s ease-in-out infinite; }
+    .cursor { animation: cursorBlink 1.1s steps(1) infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .orb-1, .orb-2, .pulse-ring, .top-beam, .wave-flow,
+      .metrics-card, .glow-bar, .cursor {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#frameClipLight)">
+    <!-- Base canvas -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bgLight)" />
+    <rect x="0" y="0" width="1200" height="320" fill="url(#dotGridLight)" />
+
+    <!-- Ambient drifting gradient orbs -->
+    <circle class="orb-1" cx="980" cy="70" r="240" fill="url(#orbCyanLight)" />
+    <circle class="orb-2" cx="220" cy="290" r="230" fill="url(#orbIndigoLight)" />
+
+    <!-- Decorative kinetic vector curves -->
+    <path d="M 620 310 C 740 245, 810 190, 930 165 C 1045 142, 1110 78, 1210 40"
+          stroke="url(#waveGradLight)" stroke-width="1.5" fill="none" />
+    <path class="wave-flow" d="M 650 320 C 765 262, 835 206, 955 182 C 1065 160, 1125 96, 1215 62"
+          stroke="#0284C7" stroke-opacity="0.22" stroke-width="1.2" fill="none" />
+
+    <!-- Top kinetic light beam -->
+    <rect class="top-beam" x="0" y="0" width="360" height="2.5" fill="url(#accentLineLight)" />
+
+    <!-- LEFT COLUMN: Identity & Positioning -->
+    <!-- Availability badge -->
+    <g>
+      <rect x="56" y="40" width="388" height="30" rx="15" fill="#ECFDF5" stroke="#10B981" stroke-opacity="0.5" stroke-width="1" />
+      <circle class="pulse-ring" cx="74" cy="55" r="4.5" fill="#10B981" />
+      <circle cx="74" cy="55" r="4" fill="#059669" />
+      <text x="88" y="59" class="mono" font-size="11.5" font-weight="600" fill="#047857" letter-spacing="0.6">
+        OPEN TO REMOTE SENIOR &amp; AI ROLES · DHAKA, BD
+      </text>
+    </g>
+
+    <!-- Main Name -->
+    <g>
+      <text x="56" y="132" class="sans" font-size="50" font-weight="800" fill="url(#nameGradLight)" letter-spacing="-0.8">
+        Injamamul Haque
+      </text>
+    </g>
+
+    <!-- Role Headline -->
+    <g>
+      <text x="56" y="168" class="sans" font-size="21" font-weight="600" fill="#0284C7" letter-spacing="-0.2">
+        Senior Next.js, Full-Stack &amp; AI Engineer
+      </text>
+      <text x="56" y="198" class="sans" font-size="14.5" font-weight="400" fill="#475569">
+        Architecting Enterprise ERP, FinTech, Interactive 3D &amp; Production LLM/RAG Systems
+      </text>
+    </g>
+
+    <!-- Compact Capability Chips -->
+    <g>
+      <rect x="56" y="228" width="180" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <text x="146" y="248" text-anchor="middle" class="mono" font-size="12" fill="#0F172A">Next.js · TypeScript</text>
+
+      <rect x="248" y="228" width="156" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <text x="326" y="248" text-anchor="middle" class="mono" font-size="12" fill="#0F172A">Node.js · Laravel</text>
+
+      <rect x="416" y="228" width="176" height="32" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <text x="504" y="248" text-anchor="middle" class="mono" font-size="12" fill="#0F172A">GSAP · 3D · LLM/RAG</text>
+
+      <!-- Subtle terminal prompt footer -->
+      <text x="58" y="288" class="mono" font-size="11.5" fill="#64748B">
+        $ whoami <tspan fill="#0284C7">→</tspan> <tspan fill="#0F172A">meinjam</tspan> <tspan fill="#94A3B8">|</tspan> <tspan fill="#475569">injam.netlify.app</tspan>
+      </text>
+      <rect class="cursor" x="328" y="277" width="7" height="13" rx="1" fill="#0284C7" />
+    </g>
+
+    <!-- RIGHT COLUMN: Floating Impact Proof Card -->
+    <g class="metrics-card">
+      <rect x="780" y="42" width="364" height="236" rx="14" fill="#FFFFFF" fill-opacity="0.94" stroke="#CBD5E1" stroke-width="1.2" />
+
+      <!-- Window Chrome Header -->
+      <circle cx="802" cy="64" r="4.5" fill="#EF4444" fill-opacity="0.85" />
+      <circle cx="818" cy="64" r="4.5" fill="#F59E0B" fill-opacity="0.85" />
+      <circle cx="834" cy="64" r="4.5" fill="#10B981" fill-opacity="0.85" />
+      <text x="854" y="68" class="mono" font-size="11" fill="#64748B">engineering-impact.ts</text>
+      <line x1="781" y1="82" x2="1143" y2="82" stroke="#E2E8F0" stroke-width="1" />
+
+      <!-- Metric Row 1 -->
+      <rect class="glow-bar" x="802" y="100" width="3.5" height="38" rx="2" fill="#0284C7" />
+      <text x="818" y="117" class="sans" font-size="18" font-weight="700" fill="#0F172A">6+ Years</text>
+      <text x="818" y="135" class="sans" font-size="12" fill="#475569">Production Full-Stack, ERP, FinTech &amp; HealthTech</text>
+
+      <!-- Metric Row 2 -->
+      <rect class="glow-bar" x="802" y="156" width="3.5" height="38" rx="2" fill="#4F46E5" />
+      <text x="818" y="173" class="sans" font-size="18" font-weight="700" fill="#0F172A">~35% Faster CWV</text>
+      <text x="818" y="191" class="sans" font-size="12" fill="#475569">SSR, Caching, Code Splitting &amp; Virtualized Tables</text>
+
+      <!-- Metric Row 3 -->
+      <rect class="glow-bar" x="802" y="212" width="3.5" height="38" rx="2" fill="#059669" />
+      <text x="818" y="229" class="sans" font-size="18" font-weight="700" fill="#0F172A">30+ UI Systems &amp; AI</text>
+      <text x="818" y="247" class="sans" font-size="12" fill="#475569">shadcn/ui, Zod, LLM APIs, RAG &amp; MCP Workflows</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="18" stroke="#CBD5E1" stroke-width="1.5" fill="none" />
+</svg>

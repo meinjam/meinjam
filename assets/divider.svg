@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="16" viewBox="0 0 1200 16" fill="none" role="presentation">
+  <defs>
+    <linearGradient id="track" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#64748B" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clipLine">
+      <rect x="0" y="7" width="1200" height="2" rx="1" />
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes glide {
+      0% { transform: translateX(-280px); }
+      100% { transform: translateX(1240px); }
+    }
+    .runner { animation: glide 4.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .runner { animation: none !important; opacity: 0; }
+    }
+  </style>
+  <rect x="0" y="7.5" width="1200" height="1" fill="url(#track)" />
+  <g clip-path="url(#clipLine)">
+    <rect class="runner" x="0" y="7" width="260" height="2" rx="1" fill="url(#pulse)" />
+  </g>
+</svg>
