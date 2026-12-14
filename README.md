@@ -65,9 +65,9 @@ I'm a **Senior Software Engineer (Full-Stack & AI)** from Dhaka, Bangladesh with
     <td width="190"><b>Frontend &amp; Motion</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,sass&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,sass&theme=light" />
-        <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,sass&theme=dark" height="36" alt="Frontend icons" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Cthreejs%2Csass&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Cthreejs%2Csass&theme=light" />
+        <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Cthreejs%2Csass&theme=dark" height="36" alt="Frontend icons" />
       </picture>
       <br />
       <img src="https://img.shields.io/badge/shadcn%2Fui-0F172A?style=flat-square" alt="shadcn/ui" />
@@ -81,9 +81,9 @@ I'm a **Senior Software Engineer (Full-Stack & AI)** from Dhaka, Bangladesh with
     <td><b>State, Backend &amp; DB</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redux,nodejs,express,laravel,php,django,mysql,mongodb,firebase&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=redux,nodejs,express,laravel,php,django,mysql,mongodb,firebase&theme=light" />
-        <img src="https://skillicons.dev/icons?i=redux,nodejs,express,laravel,php,django,mysql,mongodb,firebase&theme=dark" height="36" alt="Backend and database icons" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redux%2Cnodejs%2Cexpress%2Claravel%2Cphp%2Cdjango%2Cmysql%2Cmongodb%2Cfirebase&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=redux%2Cnodejs%2Cexpress%2Claravel%2Cphp%2Cdjango%2Cmysql%2Cmongodb%2Cfirebase&theme=light" />
+        <img src="https://skillicons.dev/icons?i=redux%2Cnodejs%2Cexpress%2Claravel%2Cphp%2Cdjango%2Cmysql%2Cmongodb%2Cfirebase&theme=dark" height="36" alt="Backend and database icons" />
       </picture>
       <br />
       <img src="https://img.shields.io/badge/TanStack_Query-0F172A?style=flat-square&logo=reactquery&logoColor=FF4154" alt="TanStack Query" />
@@ -97,9 +97,9 @@ I'm a **Senior Software Engineer (Full-Stack & AI)** from Dhaka, Bangladesh with
     <td><b>AI, Testing &amp; DevOps</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,jest,git,github,linux,vercel,sentry,figma&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,jest,git,github,linux,vercel,sentry,figma&theme=light" />
-        <img src="https://skillicons.dev/icons?i=docker,jest,git,github,linux,vercel,sentry,figma&theme=dark" height="36" alt="Testing and DevOps icons" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cjest%2Cgit%2Cgithub%2Clinux%2Cvercel%2Csentry%2Cfigma&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cjest%2Cgit%2Cgithub%2Clinux%2Cvercel%2Csentry%2Cfigma&theme=light" />
+        <img src="https://skillicons.dev/icons?i=docker%2Cjest%2Cgit%2Cgithub%2Clinux%2Cvercel%2Csentry%2Cfigma&theme=dark" height="36" alt="Testing and DevOps icons" />
       </picture>
       <br />
       <img src="https://img.shields.io/badge/LLM_APIs-0F172A?style=flat-square&logo=openai&logoColor=38BDF8" alt="LLM APIs" />
@@ -131,13 +131,15 @@ I'm a **Senior Software Engineer (Full-Stack & AI)** from Dhaka, Bangladesh with
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=meinjam&hide_border=false&border_radius=12&background=0D1117&border=1E293B&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=meinjam&hide_border=false&border_radius=12&background=FFFFFF&border=CBD5E1&stroke=E2E8F0&ring=0284C7&fire=0284C7&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0284C7&sideLabels=334155&dates=64748B" />
-    <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=meinjam&hide_border=false&border_radius=12&background=0D1117&border=1E293B&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Contribution Streak" />
+    <img width="540" src="https://github-readme-streak-stats.herokuapp.com/?user=meinjam&hide_border=false&border_radius=12&background=0D1117&border=1E293B&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Contribution Streak" />
   </picture>
-  &nbsp;
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=meinjam&theme=github_dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=meinjam&theme=default" />
-    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=meinjam&theme=github_dark" alt="GitHub Profile Summary" />
+    <img width="540" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=meinjam&theme=github_dark" alt="GitHub Profile Summary" />
   </picture>
 </p>
 
